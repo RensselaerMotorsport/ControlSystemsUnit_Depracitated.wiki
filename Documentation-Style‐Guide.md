@@ -10,7 +10,7 @@
 
 # Example File
 
-Header: File.h
+Header: [File.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Documentation-Style%E2%80%90Guide)
 
 **Inherited By**: 
 - [AnotherFile](link-to-anotherfile)
