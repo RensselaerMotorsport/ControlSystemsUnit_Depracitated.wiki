@@ -2,12 +2,6 @@
 
 **Purpose**: Briefly describe the overall purpose and functionality of the folder.
 
-## Table of Contents
-- [Example File](#example-file)
-  - [Public Functions](#public-functions)
-  - [Detailed Description](#detailed-description)
-  - [Member Function Documentation](#member-function-documentation)
-
 # Example File
 
 Header: [File.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Documentation-Style%E2%80%90Guide)
