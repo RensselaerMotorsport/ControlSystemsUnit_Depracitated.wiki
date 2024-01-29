@@ -1,5 +1,3 @@
-# Folder Name
-
 **Purpose**: Briefly describe the overall purpose and functionality of the folder.
 
 # Example File
