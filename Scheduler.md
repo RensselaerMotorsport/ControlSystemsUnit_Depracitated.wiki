@@ -1,5 +1,3 @@
-# Scheduler
-
 **Purpose**: This folder contains files that make the scheduler work.
 
 # Scheduler
