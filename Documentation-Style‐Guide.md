@@ -1,26 +1,22 @@
-**Purpose**: Briefly describe the overall purpose and functionality of the folder.
-
-# Example File
-
 Header: [File.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Documentation-Style%E2%80%90Guide)
 
-**Inherited By**: 
+*Inherited By**: 
 - [AnotherFile](link-to-anotherfile)
 - [AnotherFile2](link-to-anotherfile2)
 - [AnotherFile3](link-to-anotherfile3)
 
-## Public Functions
+# Public Functions
 
 **Function Signature**: `(return type) function(params)`
 - [int anotherFunction(bool state)](#int-anotherfunctionbool-state)
 
-## Detailed Description
+# Detailed Description
 
 This file does functions
 
-## Member Function Documentation
+# Member Function Documentation
 
-### int anotherFunction(bool state)
+## int anotherFunction(bool state)
 
 **Description**: Of said function Dose and why.
 
