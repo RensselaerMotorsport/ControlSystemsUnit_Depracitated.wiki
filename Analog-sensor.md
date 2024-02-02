@@ -1,6 +1,6 @@
 Header: [AnalogSensor.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/blob/main/Frameworks/Sensors/AnalogSensor.h)
 
-*Inherited By**: 
+*Inherited By*: 
 - [Accelerometer.h]()
 - [App.h]()
 - [BrakePressure.h]()
@@ -32,7 +32,7 @@ Abstract class for analog sensors
 
 **Example Usage**:
 ```cpp
-int val = anotherFunction(true);
+( NEED TO ADD USE CASE )
 ```
 
 ## int getMuxChannel()
@@ -43,16 +43,20 @@ int val = anotherFunction(true);
 
 **Example Usage**:
 ```cpp
-int val = another function(true);
+( NEED TO ADD USE CASE )
 ```
 
 ## auto getData() -> UDOUBLE override
 
 **Description**: Virtual function override that gets and converts the sensor data from the Waveshare adc hat.
 
-**Returns**: Raw data
+**Returns**: Raw data from the sensor. Often transformed into usable data by transfer functions.
 
 **Example Usage**:
 ```cpp
-int val = anotherFunction(true);
+void execute(highResTime startTime, highResTime enqueueTime) override {
+    // Read data from sensor and update the sensor's data log
+    I sensorData = sensor->getData();
+    sensor->update(sensorData);
+}
 ```
