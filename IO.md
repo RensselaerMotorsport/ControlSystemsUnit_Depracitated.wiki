@@ -5,7 +5,7 @@ Header: [IO.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/blob/m
 
 # Public Functions
 
-- [IO()]
+- IO()
 - [void revive()](#void-revive)
 - [void kill()](#void-kill)
 - [void enable()](#void-enable)
@@ -15,7 +15,7 @@ Header: [IO.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/blob/m
 
 # Detailed Description
 
-An abstract class above all sensor classes that deals with the state of the sensor.
+An abstract class above the sensor class that deals with the state of the sensor.
 
 # Member Function Documentation
 
