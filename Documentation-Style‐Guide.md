@@ -1,6 +1,6 @@
 Header: [File.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Documentation-Style%E2%80%90Guide)
 
-*Inherited By**: 
+*Inherited By*: 
 - [AnotherFile](link-to-anotherfile)
 - [AnotherFile2](link-to-anotherfile2)
 - [AnotherFile3](link-to-anotherfile3)
