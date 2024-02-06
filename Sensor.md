@@ -1,9 +1,9 @@
 Header: [Sensor.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/blob/main/Frameworks/Sensors/Sensor.h)
 
 **Inherited By**: 
-- [AnotherFile](link-to-anotherfile)
-- [AnotherFile2](link-to-anotherfile2)
-- [AnotherFile3](link-to-anotherfile3)
+- [AnalogSensor](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Analog-Sensor)
+- [CANSensor]()
+- [DigitalSensor]()
 
 # Public Functions
 
@@ -20,7 +20,7 @@ Header: [Sensor.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/bl
 
 # Detailed Description
 
-The function of this class is to act as a high level class for lower level classes to extend. This class will allow the various sensors to work and communicate with the motor controller class. This class will dictate how sensors behave and fetch/store data that is received from the physical sensors.
+The function of this class is to act as a high-level class for lower-level classes to extend. This class will allow the various sensors to work and communicate with the motor controller class. This class will dictate how sensors behave and fetch/store data received from the physical sensors.
 
 # Member Function Documentation
 
@@ -69,50 +69,54 @@ void Scheduler::registerSensor(int id, Sensor<T, I>& sensor) {
 
 ## virtual I getData()
 
-**Description**: Of said function Dose and why.
+**Description**: Returns the raw data from the sensor. ( Should be done in update, update here after )
 
-**Returns**: What the function returns. (Dont include if void)
+**Returns**: Raw data from a sensor in UDOUBLE form.
 
 **Example Usage**:
 ```cpp
-int val = anotherFunction(true);
+I sensorData = sensor->getData();
 ```
 
 ***
 
 ## virtual void update(I var)
 
-**Description**: Of said function Dose and why.
-
-**Returns**: What the function returns. (Dont include if void)
+**Description**: Updates the sensor's datalog with the current value in the sensor.
 
 **Example Usage**:
 ```cpp
-int val = anotherFunction(true);
+sensor->update(sensorData);
 ```
 
 ***
 
 ## void writeDataToFile(std::string filename)
 
-**Description**: Of said function Dose and why.
-
-**Returns**: What the function returns. (Dont include if void)
+**Description**: Write the data log data to a file in any format you want.
 
 **Example Usage**:
 ```cpp
-int val = anotherFunction(true);
+Scheduler::~Scheduler() {
+    while(!tasks.empty()) {
+        auto task = tasks.top();
+        // TODO: Maybe add sensor name when function is made for that.
+        std::string filename = std::to_string(task->getId()) + "_output.csv";
+        task->writeDataToFile(filename);
+        tasks.pop();
+    }
+}
 ```
 
 ***
 
 ## virtual std::string toString(T v)
 
-**Description**: Of said function Dose and why.
+**Description**: Helper function for writing data to file. ( Protected ) To be implemented by each sensor.
 
-**Returns**: What the function returns. (Dont include if void)
+**Returns**: String of raw data from sensor inputed.
 
 **Example Usage**:
 ```cpp
-int val = anotherFunction(true);
+[int val = anotherFunction(true);](std::string toString(float v) override { return std::to_string(v); })
 ```
