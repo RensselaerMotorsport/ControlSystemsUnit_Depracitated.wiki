@@ -1,7 +1,7 @@
 Header: [IO.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/blob/main/Frameworks/Sensors/IO.h)
 
 *Inherited By*: 
-- [Sensor]()
+- [Sensor](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Sensor)
 
 # Public Functions
 
