@@ -3,11 +3,11 @@ Header: [AnalogSensor.h](https://github.com/RensselaerMotorsport/ControlSystemsU
 *Inherited By*: 
 - [Accelerometer]()
 - [App]()
-- [BrakePressure]()
-- [ShockPot]()
-- [SteeringColumn]()
+- [Brake Pressure]()
+- [Shock Pot]()
+- [Steering Column]()
 - [Temperature]()
-- [WheelFlux]()
+- [Wheel Flux]()
 
 # Public Functions
 
