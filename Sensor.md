@@ -2,8 +2,8 @@ Header: [Sensor.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/bl
 
 **Inherited By**: 
 - [Analog Sensor](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Analog-Sensor)
-- [CAN Sensor]()
-- [Digital Sensor]()
+- [CAN Sensor](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/CAN-Sensor)
+- [Digital Sensor](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki/Digital-Sensors)
 
 # Public Functions
 
