@@ -25,3 +25,4 @@ This file does functions
 **Example Usage**:
 ```cpp
 int val = anotherFunction(true);
+```
