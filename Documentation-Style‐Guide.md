@@ -7,7 +7,6 @@ Header: [File.h](https://github.com/RensselaerMotorsport/ControlSystemsUnit/wiki
 
 # Public Functions
 
-**Function Signature**: `(return type) function(params)`
 - [int anotherFunction(bool state)](#int-anotherfunctionbool-state)
 
 # Detailed Description
