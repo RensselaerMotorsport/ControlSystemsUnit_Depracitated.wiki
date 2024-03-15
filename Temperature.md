@@ -12,7 +12,7 @@ This class is the controller/handler class for the various temperature sensors t
 
 # Member Function Documentation
 
-## float get_Celsius()
+## float getCelsius()
 
 **Description**: Getter function for the Celsius variable.
 
@@ -23,7 +23,7 @@ This class is the controller/handler class for the various temperature sensors t
 <Not USED YET>
 ```
 
-## float get_Fahrenheit()
+## float getFahrenheit()
 
 **Description**: Getter function for the Fahrenheit variable.
 
