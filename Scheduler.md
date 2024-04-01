@@ -16,7 +16,7 @@ The Scheduler class is responsible for managing and executing tasks in a timely 
 
 ### void registerSensor(int id, Sensor<T, I>& sensor)
 
-**Description**: Registers a sensor with the scheduler, creating a task for it in the priority queue.
+**Description**: Registers a sensor with the scheduler, creating a task for it in the priority queue. This function sacrifices safety for ease of use, if you delete the sensor from outside the contained scheduler you will break it.
 
 **Example Usage**:
 ```cpp
